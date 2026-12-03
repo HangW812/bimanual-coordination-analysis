@@ -10,7 +10,7 @@ Wei, H., Bos, R., & Drijvers, P. (2026). An embodied approach to covariational r
 
 ## Scope and status
 
-This collection contains study-related research scripts organized by function and given descriptive filenames. The analytical logic and parameters of the selected implementations have been retained, while machine-specific file paths have been adapted for reuse. The collection is intended as a methodological resource rather than an exact computational reproduction of the published results. The related article provides the reference for the published methodology (Sections 3.5.1, 3.6, and 4.1.2). No participant-level data are included.
+This collection contains research scripts organized by analytical function to facilitate understanding, adaptation, and reuse across datasets. It is intended as a methodological resource for analysing bimanual coordination and sensorimotor interaction in digital learning environments. The related article provides the reference for the published methodology (Sections 3.5.1, 3.6, and 4.1.2). No participant-level data are included.
 
 ## Input data and upstream processing
 
