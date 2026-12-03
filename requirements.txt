@@ -1,0 +1,6 @@
+# Dependencies inferred from the supplied scripts; original versions unknown.
+pandas
+openpyxl
+numpy
+scipy
+matplotlib

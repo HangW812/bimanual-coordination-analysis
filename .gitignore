@@ -1,0 +1,19 @@
+# Keep research data and generated outputs outside Git.
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.jsonl
+*.log
+*.zip
+*.mp4
+*.mov
+*.avi
+*.wav
+*.pdf
+data/
+outputs/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.env
