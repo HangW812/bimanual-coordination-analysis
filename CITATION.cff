@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "Bimanual Coordination Analysis"
+message: "If you use this software, please cite it using the metadata below. Please also cite the related article when discussing the study or its methodology."
+type: software
+
+authors:
+  - family-names: Wei
+    given-names: Hang
+    orcid: "https://orcid.org/0000-0002-5982-4616"
+
+repository-code: "https://github.com/HangW812/bimanual-coordination-analysis"
+
+abstract: >
+  Python scripts and analytical workflows for investigating bodily
+  action, sensorimotor coordination, and mathematical thinking in
+  digital learning environments, with a focus on touchscreen-based
+  hand-tracking data, bimanual coordination, exploration-fluency
+  transitions, and covariational reasoning.
+
+keywords:
+  - embodied learning
+  - mathematics education
+  - hand tracking
+  - bimanual coordination
+  - sensorimotor coordination
+  - covariational reasoning
+  - learning analytics
+  - research software
+  - Python
+
+references:
+  - type: article
+    authors:
+      - family-names: Wei
+        given-names: Hang
+      - family-names: Bos
+        given-names: Rogier
+      - family-names: Drijvers
+        given-names: Paul
+    title: "An embodied approach to covariational reasoning: a hand-tracking study"
+    journal: "Educational Studies in Mathematics"
+    year: 2026
+    volume: 121
+    issue: 1
+    start: 119
+    end: 142
+    doi: "10.1007/s10649-025-10435-8"
