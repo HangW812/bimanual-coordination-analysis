@@ -98,3 +98,11 @@ Task-specific parameters, including target-coordinate mappings, smoothing window
 No original participant records, videos, workbooks, or assessment CSVs are distributed. The related article describes the data-access restrictions and availability of analysis code. Use otherwise authorized data when adapting the methods.
 
 Please cite the related article when discussing the study or its methodology, and the specific software release when using the code. Contributions and methodological extensions are welcome subject to the applicable reuse permissions.
+
+## License
+
+Copyright © 2026 Utrecht University.
+
+Developed by Hang Wei at the Freudenthal Institute, Utrecht University.
+
+This software is released under the MIT License. See the [LICENSE](LICENSE) file for details.
