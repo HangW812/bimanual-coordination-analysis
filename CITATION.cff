@@ -2,6 +2,7 @@ cff-version: 1.2.0
 title: "Bimanual Coordination Analysis"
 message: "If you use this software, please cite it using the metadata below. Please also cite the related article when discussing the study or its methodology."
 type: software
+license: MIT
 
 authors:
   - family-names: Wei
